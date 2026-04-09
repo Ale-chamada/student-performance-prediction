@@ -43,8 +43,8 @@ The dataset is **synthetic** (made for learning) and is stored as `data/student_
 If you use Git:
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/Ale-chamada/student-performance-prediction
+cd student-performance-prediction
 ```
 
 ### 2. Create a virtual environment (recommended)
