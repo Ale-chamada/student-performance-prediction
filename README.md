@@ -101,7 +101,7 @@ After running the notebook you will see:
 
 With the **included** `student_data.csv` and `random_state=42` for the split, a typical run is around **91% test accuracy** for Logistic Regression and **89%** for the Decision Tree — your numbers may differ slightly if you regenerate the CSV.
 
-Because the data are synthetic and small, treat metrics as **learning exercises**, not real-world performance claims.
+Because the data are synthetic, littleand small, treat metrics as **learning exercises**, not real-world performance claims.
 
 ## Future improvements
 
